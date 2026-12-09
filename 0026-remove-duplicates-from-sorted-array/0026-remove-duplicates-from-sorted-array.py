@@ -6,6 +6,8 @@ class Solution(object):
                 slow+=1
                 nums[slow]=nums[fast]
         return slow+1
+           
+
         
 
       
